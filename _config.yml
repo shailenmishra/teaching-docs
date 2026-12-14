@@ -2,8 +2,8 @@ title: Prof. Mishra's Courses
 description: Course materials and other instructional details are found here.
 theme: just-the-docs
 
-url: https://shailenmishra.github.io
-baseurl: /teaching-docs
+url: https://teaching-docs-8mh.pages.dev/
+baseurl:
 
 aux_links:
   SWAT Moodle: https://moodle.swarthmore.edu/
