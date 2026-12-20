@@ -1,0 +1,110 @@
+---
+title: ENGL 2W Schedule
+parent: ENGL 2W 2027
+nav_order: 2
+layout: default
+nav_exclude: true
+---
+
+# ENGL 2W Weekly Schedule
+{: .no_toc }
+
+Below you will find the weekly breakdown of scheduled readings and assignments. This schedule might change with prior notice. The abbreviation *TWS* refers to the textbook *The Writer's Style*. Also, wherever the readings don't have a link to them, please check Perusall for the corresponding pdf file.  
+
+<details markdown="block">
+  <summary>
+    Table of Contents
+  </summary>
+- TOC
+{:toc}
+</details>
+
+## Week 1 
+
+### Jan 21
+
+- Syllabus and peer introduction
+- Discussion of "An Introduction to Style" in TWS
+- Discussion of "Contemporary Views on Style" by Brian Ray
+- Introduction to [Perusall](https://www.youtube.com/watch?v=-ysn9nEZyKs) and collaborative annotation
+
+{: .homework }
+> 1) Complete the assigned reading for the next class; 2) Learning pods will be decided over the weekend and the information will be emailed to you; 3) Complete the reflection activity by **Jan 25** in Moodle titled "Your Thoughts on Style"
+
+
+## Week 2
+
+### Jan 26
+
+- Discussion of "What Is Style?" and "Style as Thinking outside the Box" in TWS
+- Discussion of "[Do LLMs write like humans? Variation in grammatical and rhetorical styles](https://www.pnas.org/doi/10.1073/pnas.2422455122)"
+- Discussion of the newsletter: "[Out of grief, and into anger](https://web.archive.org/web/20200619193509/https://heated.world/p/out-of-grief-and-into-anger)" by Emily Atkin
+
+{: .homework }
+> Complete the assigned reading for the next class
+
+### Jan 28
+
+- Introduction to Project 1 - Handout
+- Discussion of "Why Style Matters" and "Style Pushing the Envelope" in TWS
+- Discussion of the essay "Writers Must Develop a Strong Original Voice" by Patrick Thomas from the book *Bad Ideas about Writing*
+- Discussion of the newsletter: "[How to Write for Public Audiences](https://www.publishnotperish.net/p/how-to-write-for-public-audiences)" by Jenn McClearen
+
+{: .homework }
+> Complete the assigned reading for the next class
+
+## Week 3
+
+### Feb 2
+
+- Discussion of "Style in Sentences" in TWS
+- Discussion of "[How to Do Public Writing](https://doi.org/10.1017/pub.2025.24)"
+- Discussion of essay "Public Writing for Social Change" by Ashley J. Holmes (pages 199-204)
+- In-class writing/invention activity: brainstorm potential newsletter ideas
+
+{: .homework }
+> 1) Complete the assigned reading for the next class; 2) Submit P1 - Topic Proposal by **Feb 3** 
+
+### Feb 4
+
+- Discussion of essay "Public Writing for Social Change" by Ashley J. Holmes (pages 205-212)
+- Discussion of article "Email Newsletters Are a New Literary Genre" by Molly Fischer
+- Discussion of the newsletter: "[What makes a good newsletter?](https://onethingnewsletter.substack.com/p/what-makes-a-good-newsletter)"
+- In-class activity: Analysis of the newsletter genre, discussion of your newsletter idea, and analyzing its audience, purpose and exigency
+
+{: .homework }
+> 1) Complete the assigned reading for the next class; 2) Submit an outline of your newsletter and preliminary research by **Feb 7** 
+
+## Week 4
+
+### Feb 9
+
+- Discussion of "Frontiers of Style in Rhetoric and Composition" by Brian Ray (pages 123-135)
+- Discussion of the newsletter: "[Geese Are Good For You](https://chasingnature.substack.com/p/geese-are-good-for-you)" by Bryan Pfeiffer
+- Discussion of the newsletter: "[Why nature sometimes needs a helping hand?](https://ruthbradshaw.substack.com/p/why-nature-sometimes-needs-a-helping)" by Ruth Bradshaw
+
+{: .homework }
+> 
+
+### Feb 11
+
+- 
+
+{: .homework }
+> 
+
+## Week 5
+
+### Feb 16
+
+- 
+
+{: .homework }
+> 
+
+### Feb 18
+
+- 
+
+{: .homework }
+> 

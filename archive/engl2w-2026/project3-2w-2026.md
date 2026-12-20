@@ -41,7 +41,7 @@ Grade points: 30%
 - As far as submitting and sharing your Rough Draft is concerned to receive feedback,
 	- Please follow the instructions as per the section "[Share [your work] with one person](https://www.notion.com/help/share-your-work#share-with-one-person)". You'll give full access to me and your peer reviewer by using our Swarthmore email ID.
 	- Also use the "Copy link" option to copy the link to your draft and upload that link to Moodle for easy access by me and your peer reviewer
-	  ![A screenshot of Notion's share & publish interface with "Copy link" as a button on bottom right](../assets/Pasted_image_20260130231819.png)
+	  ![A screenshot of Notion's share & publish interface with "Copy link" as a button on bottom right](../../assets/Pasted_image_20260130231819.png)
 - Get feedback from your instructor, peers, and Writing Associate (WA). 
 - Revise and finalize your draft. The final draft should be published on the web. Follow the instructions on this page: "[Share with the web](https://www.notion.com/help/share-your-work#share-with-the-web)." Copy the published link and submit it to Moodle.
 

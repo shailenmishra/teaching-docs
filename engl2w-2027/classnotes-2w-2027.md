@@ -1,6 +1,6 @@
 ---
 title: ENGL 2W Class Notes
-parent: ENGL 2W 2026
+parent: ENGL 2W 2027
 layout: default
 nav_exclude: true
 ---
@@ -96,7 +96,3 @@ intrinsically related to *what* is said—its content.
 
 
 ## Class Slides
-
-- [Jan 26 class](./slides/jan26-2w-2026.html)
-- [Jan 28 class](./slides/jan28-2w-2026.html)
-- [Feb 2 class](./slides/feb2-2w-2026.html)
