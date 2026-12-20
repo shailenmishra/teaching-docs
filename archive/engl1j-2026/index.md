@@ -1,6 +1,6 @@
 ---
 title: ENGL 1J 2026
-nav_exclude: true
+parent: Archive
 nav_order: 2
 layout: default
 has_toc: false
