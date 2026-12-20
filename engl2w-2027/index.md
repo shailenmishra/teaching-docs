@@ -1,6 +1,5 @@
 ---
-title: ENGL 2W 2026
-nav_exclude: true
+title: ENGL 2W 2027
 nav_order: 3
 layout: default
 has_toc: false
