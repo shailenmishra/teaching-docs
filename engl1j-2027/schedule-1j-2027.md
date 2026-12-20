@@ -23,11 +23,15 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 ### Jan 20
 
 - Syllabus and peer introduction
-- Discussion of the following articles by scholar David Buck : 1) "[On Rhetoric](https://pressbooks.howardcc.edu/essentials/chapter/on-rhetoric/)"; 2) "[The Rhetorical Situation](https://pressbooks.howardcc.edu/essentials/chapter/the-rhetorical-situation/)"; 3) "[Language Matters: A Rhetorical Look at Writing](https://pressbooks.howardcc.edu/essentials/chapter/language-matters-a-rhetorical-look-at-writing/)"
+- Discussion of the following articles by scholar David Buck :
+	1. "[On Rhetoric](https://pressbooks.howardcc.edu/essentials/chapter/on-rhetoric/)"
+	2. "[The Rhetorical Situation](https://pressbooks.howardcc.edu/essentials/chapter/the-rhetorical-situation/)"
+	3. "[Language Matters: A Rhetorical Look at Writing](https://pressbooks.howardcc.edu/essentials/chapter/language-matters-a-rhetorical-look-at-writing/)"
 - Discussion of the book chapter "Emotion and Persuasion in Classical Antiquity - Introduction" (pages 1-6) by Ed Sanders
 
 {: .homework }
-> 1) Complete the assigned reading for the next class; 2) Complete the reflection activity by **Jan 24** in Moodle titled "Your Thoughts on Persuasion"
+> 1. Complete the assigned reading for the next class
+> 2. Complete the reflection activity by **Jan 24** in Moodle titled "Your Thoughts on Persuasion"
 
 ## Week 2
 
@@ -49,7 +53,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Introduction to [Project 1 - Handout](project1-1j-2027.html)
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Learning pods will be decided over the weekend and the information will be emailed to you
+> 1. Read the assigned readings for the next class
+> 2. Learning pods will be decided over the weekend and the information will be emailed to you
 
 ## Week 3
 
@@ -60,7 +65,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of the flyer "[Campaign to Save the Hemlocks](https://mianus.org/wp-content/uploads/1-page-Campaign-to-Save-the-Hemlocks-FINAL.pdf)"
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Submit P1 - Topic Proposal by **Feb 2**
+> 1. Read the assigned readings for the next class
+> 2. Submit P1 - Topic Proposal by **Feb 2**
 
 ### Feb 3
 
@@ -68,7 +74,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of the podcast "[Climate Magic: Eco-grief on the Frontline, with Ashlee Cunsolo](https://www.khsu.org/show/climate-magic/2025-07-21/climate-magic-ashlee-cunsolo)" by Sarah Jaquette Ray and Ashlee Cunsolo
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Submit an outline of your rhetorical analysis paper and what sort of contents (text, audio, video, interactive, etc.) might go into it by **Feb 7**
+> 1. Read the assigned readings for the next class
+> 2. Submit an outline of your rhetorical analysis paper and what sort of contents (text, audio, video, interactive, etc.) might go into it by **Feb 7**
 
 ## Week 4
 
@@ -80,7 +87,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - In-class writing activity: collectively as a class we'll do a test composition in ArcGIS StoryMaps by rhetorically analyzing "[The Polar Opposite](https://tinyurl.com/7a6ukkrc)" magazine cover of *The New Yorker*
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Start working on P1 - Rough Draft
+> 1. Read the assigned readings for the next class
+> 2. Start working on P1 - Rough Draft
 
 ### Feb 10
 
@@ -89,7 +97,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - In-class writing activity: continue to work collectively as a class on a test composition on ArcGIS StoryMaps
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Submit P1 - Rough Draft by **Feb 14**
+> 1. Read the assigned readings for the next class
+> 2. Submit P1 - Rough Draft by **Feb 14**
 
 ## Week 5
 
@@ -100,7 +109,9 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - In-class discussion on P1 revision
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Submit P1 - Peer Feedback by **Feb 16**; 3) Start revising P1 - Rough Draft
+> 1. Read the assigned readings for the next class
+> 2. Submit P1 - Peer Feedback by **Feb 16**
+> 3. Start revising P1 - Rough Draft
 
 ### Feb 17
 
@@ -109,7 +120,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - In-class discussion on P1 revision
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) P1 - Final Draft due by **Feb 21**
+> 1. Read the assigned readings for the next class
+> 2. P1 - Final Draft due by **Feb 21**
 
 
 ----XXXXXXXXXXXXXXXXXXXXXXX
