@@ -18,36 +18,19 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 {:toc}
 </details>
 
-## Week 1 
 
-### Jan 20
-
-- Syllabus and peer introduction
-	- Discussion of the following articles by scholar David Buck : 1) "[On Rhetoric](https://pressbooks.howardcc.edu/essentials/chapter/on-rhetoric/)"; 2) "[The Rhetorical Situation](https://pressbooks.howardcc.edu/essentials/chapter/the-rhetorical-situation/)"; 3) "[Language Matters: A Rhetorical Look at Writing](https://pressbooks.howardcc.edu/essentials/chapter/language-matters-a-rhetorical-look-at-writing/)"
-	- Discussion of the newsletter "[Out of grief, and into anger](https://web.archive.org/web/20200619193509/https://heated.world/p/out-of-grief-and-into-anger)" by Emily Atkin
-- In-class writing activity: make a list of rhetorical concepts you learned
-
-{: .homework }
-> Complete the assigned reading for the next class
-
-### Jan 22
-
-- Discussion of the chapter "[The Rhetorical Situation](https://open.lib.umn.edu/rhetoricaltheory/chapter/the-rhetorical-situation/)" in the book *Reading Rhetorical Theory*
-- Discussion of the [speech by Kathy Jetnil-Kijiner at the 2014 UN Climate Summit](https://youtu.be/mc_IgE7TBSY). Please read this [companion piece](https://www.kathyjetnilkijiner.com/three-weeks-after-the-un-climate-summit-or-coming-home-to-a-climate-reality/) alongside watching the video
-- In-class writing activity: add to the list of rhetorical concepts you learned
-
-{: .homework }
-> 1) Complete assigned readings for the next class; 2) Learning pod will be decided over the weekend and the information will be emailed to you; 3) Complete the reflection activity by **Jan 25** in Moodle titled "Your Thoughts on Persuasion"
+----XXXXXXXXXXXXXXXXXXXXXXX
 
 ## Week 2
 
 ### Jan 27
 
-- Introduction to Project 1 - Handout
+
 - Discussion of articles "[Why Learn Rhetorical Analysis?](https://drew-m-loewe.gitbook.io/rhetorical-analysis/2.-why-learn-rhetorical-analysis)" and "[Rhetoric and Emotion](https://drew-m-loewe.gitbook.io/rhetorical-analysis/12.-rhetoric-and-emotion)" by scholar Drew M. Loewe
 - Discussion of essay "Under the Weather" by Ash Sanders from the book *All We Can Save: Truth, Courage, and Solutions for the Climate Crisis*
 - Discussion of the podcast "[Why Climate Emotions Matter](https://soundcloud.com/jenniferwren/episode-2-why-climate-emotions)"
 - In-class writing activity: seeing and naming emotions in everyday rhetoric
+- [Class Notes](slides/jan27-1j-2026.html)
 
 {: .homework }
 > Read the assigned readings for the next class
@@ -57,6 +40,7 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of chapters "The Problem with Facts" and "The Fear Factor" by Katharine Hayhoe from the book *Saving Us: A Climate Scientist's Case for Hope and Healing in a Divided World*
 - Discussion of the documentary [*Chasing Coral*](https://youtu.be/aGGBGcjdjXA?si=9ggV07BFUnYEnCPj): watch the first 22 minutes of this documentary
 - In-class writing activity: seeing and naming emotions in everyday rhetoric
+- [Class Notes](slides/jan29-1j-2026.html)
 
 {: .homework }
 > 1) Read the assigned readings for the next class; 2) Submit P1 - Topic Proposal by **Feb 1** (submit a communication genre and example from an environmental organization you plan to rhetorically analyze as part of Project 1)
@@ -68,6 +52,7 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of "Introduction" (pages 1-14) from the book *A Sense of Urgency: How the Climate Crisis Is Changing Rhetoric* by Debra Hawhee
 - Discussion of the podcast "[Climate Magic: Eco-grief on the Frontline, with Ashlee Cunsolo](https://www.khsu.org/show/climate-magic/2025-07-21/climate-magic-ashlee-cunsolo)" by Sarah Jaquette Ray and Ashlee Cunsolo
 - Discussion of the communication genre example you plan to analyze for Project 1
+- [Class Notes](slides/feb3-1j-2026.html)
 
 {: .homework }
 > Read the assigned readings for the next class
@@ -77,7 +62,8 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of "[Close Reading](https://writingxhumanities.berkeley.edu/close-reading/)" in Humanities Writing
 - Discussion of [sample "Rhetorical Analysis"](https://dtext.org/icap/rjs/Chapter_9_RhetoricalAnalysis.pdf): how to design and structure your analysis 
 - Discussion of "[Getting started with ArcGIS StoryMaps](https://storymaps.arcgis.com/stories/cea22a609a1d4cccb8d54c650b595bc4)"
-- In-class writing activity: collectively as a class we'll do a test composition in ArcGIS StoryMaps by rhetorically analyzing "[The Polar Opposite](https://tinyurl.com/7a6ukkrc)" magazine cover of *The New Yorker* 
+- In-class writing activity: collectively as a class we'll do a test composition in ArcGIS StoryMaps by rhetorically analyzing "[The Polar Opposite](https://tinyurl.com/7a6ukkrc)" magazine cover of *The New Yorker*
+- [Class Notes](slides/feb5-1j-2026.html)
 
 {: .homework }
 > 1) Read the assigned readings for the next class; 2) Submit an outline of your rhetorical analysis paper and what sort of contents (text, audio, video, interactive, etc.) might go into it by **Feb 8**
@@ -106,36 +92,32 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 
 ### Feb 17
 
-- Discussion of article "Teaching and (Re)Learning the Rhetoric of Emotion" by Shari Stenberg
-- In-class peer feedback of P1 - Rough Draft
+- Discussion of article "Teaching and (Re)Learning the Rhetoric of Emotion" by Shari Stenberg (pages 349-362)
+- In-class activity: peer feedback of P1 - Rough Draft based on the questionnaire that will be provided to you
+- In-class help with composing your work in ArcGIS StoryMaps
+- [Class Notes](slides/feb17-1j-2026.html)
 
 {: .homework }
-> 1) Read the assigned readings for the next class; 2) Continue to work on P1 - Rough Draft
+> 1) Read the assigned readings for the next class; 2) Submit P1 - Peer Feedback by **Feb 18**; 3) Start revising P1 - Rough Draft
 
 ### Feb 19
 
-- Discussion of video "[Umwelt: The hidden sensory world of animals](https://bigthink.com/series/explain-it-like-im-smart/animal-senses/)"
-- Discussion of the ["Introduction"](https://drive.google.com/file/d/1iTXsPQoGnCpWHj3l1VbcJd-502rxRfYU/view) chapter in the book *The Sensory Modes of Animal Rhetorics*
-- Discussion of the chapter "Prologue: Culture and Everyday Nature" in *OTW*
-- C4 representatives visit class
-- Discussion of "[Urban Coyote: What wildlife in cities can teach us about ourselves](https://www.kuow.org/stories/a-coyote-walks-into-a-quiznos)"
-- Discussion of the chapter "Living In a Circle of Beating Hearts" in *OTW*
-- Peer-review workshop on P1 - Rough Draft in class. Submit peer feedback to Moodle by Feb 23 midnight.
-
+- Discussion of the podcast "[Is a River Alive? An Interview with Robert Macfarlane](https://emergencemagazine.org/conversation/is-a-river-alive/)"
+- In-class help with composing your work in ArcGIS StoryMaps
+ 
 {: .homework }
-> 1) Start revising P1 - Rough Draft; 2) Read the article "[*Shinrin-Yoku*, Forest Bathing](https://japanhouse.illinois.edu/education/insights/shinrin-yoku)"; 3) Listen to "[Finding the Mother Tree: An Interview with Suzanne Simard](https://emergencemagazine.org/interview/finding-the-mother-tree/)"; 4) Read "[The 'Mother Tree' idea is everywhere --- but how much of it is real](https://drive.google.com/file/d/1Hevpgi-sB09-Ex5q91Zs24zXL105bqtv/view?usp=sharing)?"; 5) Read "[Draft: Crum Woods History talk/contextualization](https://docs.google.com/document/d/10iXy7TMYCg4rcRx5eKDN63wsy1LKv8zkJavRYkb4deI/edit)"
-
+> 1) Read the assigned readings for the next class; 2) P1 - Final Draft due by **Feb 22**
 
 ## Week 6
 
 ### Feb 24
 
-- Introduction to [Project 2 - Handout]()
+- Introduction to [Project 2 - Handout](project2-1j-2026.html)
 - Discussion of the chapter "Prologue: Culture and Everyday Nature" and "Living In a Circle of Beating Hearts" in *OTW*
-- Discussion of the podcast [Learning to Listen to Plants: An Interview with Monica Gagliano](https://emergencemagazine.org/conversation/learning-to-listen-to-plants/)
+- Discussion of the podcast ["Learning to Listen to Plants: An Interview with Monica Gagliano"](https://emergencemagazine.org/conversation/learning-to-listen-to-plants/)
 
 {: .homework }
-> 1) Read the chapter "The Granddaddy of All Trash Days" in *OTW* on Perusall; 2) Read "[Take a break from your screen and look at plants](https://theconversation.com/take-a-break-from-your-screen-and-look-at-plants-botanizing-is-a-great-way-to-engage-with-life-around-you-210616)" on Perusall; 3) Read "[Shinrin-Yoku, Forest Bathing](https://japanhouse.illinois.edu/education/insights/shinrin-yoku)" on Perusall; 4) Additionally, go over the [Scott Arboretum brochure](https://www.scottarboretum.org/wp-content/uploads/2023/07/IntroTourBrochure-Updated-2022-printer-mark.pdf) 
+> 1) Read the chapter "The Granddaddy of All Trash Days" in *OTW* on Perusall; 2) Read "[Take a Break from Your Screen and Look at Plants](https://theconversation.com/take-a-break-from-your-screen-and-look-at-plants-botanizing-is-a-great-way-to-engage-with-life-around-you-210616)" on Perusall; 3) Read "[Shinrin-Yoku, Forest Bathing](https://japanhouse.illinois.edu/education/insights/shinrin-yoku)" on Perusall; 4) Additionally, go over the [“Draft: Crum Woods History talk/contextualization”](https://docs.google.com/document/d/10iXy7TMYCg4rcRx5eKDN63wsy1LKv8zkJavRYkb4deI/edit) 
 
 ### Feb 26
 
@@ -160,7 +142,7 @@ Below you will find the weekly breakdown of scheduled readings and assignments. 
 - Discussion of potential topic ideas for Project 2
 
 {: .homework }
-> 1) Submit P2 - Topic Proposal by **Mar 6** (flexible deadline); 2) Complete the assigned reading for the next class; 3) Read “SWAT Research Guide” module in Moodle 
+> 1) Submit P2 - Topic Proposal by **Mar 6** (flexible deadline); 2) Complete the assigned reading for the next class; 3) Read “SWAT Research Guide” module in Moodle; 4) Submit P2 - Outline by **Mar 16** 
 
 ## Week 8
 
@@ -171,132 +153,134 @@ SPRING BREAK. NO CLASS.
 <figcaption>“The Snowdrop”, a plate from “The Temple of Flora”, the third and final part of Robert John Thornton’s <em>New Illustration of the Sexual System of Carolus von Linnaeus (1807)</em>
 </figcaption>
 
-
 ## Week 9
 
 ### Mar 17
 
-- Discussion of your P2 topic ideas
-- Discussion of "SWAT Research Guide" module in Moodle (Check under Week #9 of your [course page](https://moodle.swarthmore.edu/course/view.php?id=25843) in Moodle)
-- A walk to the Writing Center to view and discuss poster examples
-- In-class work time to research about your topic idea and tweak your topic idea if necessary
-- Discussion of "Speaking a Shared Language" in *OTW*
+- Discussion of chapter "Speaking a Shared Language" in *OTW*
+- Discussion of the TED Talk "[Design for all 5 senses](https://www.ted.com/talks/jinsop_lee_design_for_all_5_senses?subtitle=en)" by Jinsop Lee
+- Discussion of ArcGIS frame "[Building for tomorrow: Revitalizing Toronto's waterfront with residential development in West Don Lands](https://storymaps.arcgis.com/frames/5c60a8cd07d24e50a08817be182ea298)"
+- Katrien de Waard visits class to help develop topic ideas further and supply research resources
 
 {: .homework }
-> 1) Continue research on your topic idea and start composing P2- Outline; 2) Read the assigned readings for next class
+> 1) Complete the assigned readings for the next class; 2) Revisit the “SWAT Research Guide” module in Moodle to expand upon your research
 
 ### Mar 19
 
-- Sign-up for upcoming SPA sessions (Book a slot with the SPA you'll be working with)
-- Discussion of "[Creating Effective Poster Presentations](https://colinpurrington.com/tips/poster-design/)" and knowing the conference poster presentation genre
-- Adapting the poster genre for P2
+- Discussion of chapter "A Gardener Grows" in *OTW*
+- Discussion of "Storyboard(ing): Multimodal Tool and Artifact" by Brandy Ball Blake and Karen J. Head from the book *[Multimodal Composing: Strategies for Twenty-First-Century Writing Consultations](https://www.jstor.org/stable/j.ctvg8p6gt)*
+- Discussion of ArcGIS frame "[GIS Day 2025: Celebrate with the mappiest people globally and locally](https://storymaps.arcgis.com/frames/e759dec0cb6b435d954896a3a1ea48e7)"
+- In-class work time to develop storyboard for project 2
 
 {: .homework }
-> 1) Submit P2 - Outline by Mar 23; 2) Install Adobe Express before March 25 class. Go to [this link](https://kb.swarthmore.edu/pages/viewpage.action?pageId=26476648) and install Adobe Express & Creative Cloud for free on your personal computer; 3) Bring to next class any multimodal content/artifact (such as an image, audio clip, an object, video, catch phrase) associated with your P2 topic that can act as a "hook" or "catch" to draw the audience to your poster
+> 1) Complete the assigned readings for the next class; 2) Submit P2 - Storyboard by **Mar 19**; 3) Submit P2 - Rough Draft by **Mar 22**
+
 
 ## Week 10
 
 ### Mar 24
 
-- The guest speaker will lead the class on using Adobe Express to help students with the poster design. Other potential tools: Canva, Google Slides or Adobe InDesign.
-- Start designing your poster
-- Discussion of the chapter "Shut the Door" in *OTW*
+- Discussion of "[The Cost of Casting Animals as Heroes and Villains in Conservation Science](https://theconversation.com/the-cost-of-casting-animals-as-heroes-and-villains-in-conservation-science-263883)" by Adam Meyer and Kristy Ferraro
+- In-class time to receive feedback on P2 - Rough Draft and get any questions answered 
 
 {: .homework }
-> 1) Continue to work on your poster; 2) Meet with the Speaking Associates to prepare your elevator pitch for the poster session
+> 1) Complete the assigned readings for the next class; 2) Submit P2 - Peer Feedback by **Mar 25**
 
 ### Mar 26
 
-- Discussion of ["Why Posters?" and "Design Thinking"](https://drive.google.com/file/d/1yYqEQ4NwSCpQuCm1KYkzg1PSVhIoK1tZ/view?usp=sharing) from Zen Faulkes's book *Better Posters*
-- Get feedback on your poster and review your poster's multimodal aspects
-- Ask questions and get feedback on your preparation for the elevator speech
+- Discussion of "[Corn Tastes Better on the Honor System](https://emergencemagazine.org/feature/corn-tastes-better/)" by Robin Wall Kimmerer
+- In-class time to receive feedback on P2 - Rough Draft and get any questions answered
 
 {: .homework }
-> 1) Prepare for your poster presentation; 2) Meet with the Speaking Associates to prepare your elevator pitch for the poster session
+> 1) Complete the assigned readings for the next class; 2) Submit P2 - Final Draft by **Mar 29**
+
 
 ## Week 11
 
 ### Mar 31
 
-- Poster Presentation - Venue: Singer Hall Atrium; Time: 10-11am (some food will be provided)
-- You present your topic/argument to the attendees and get feedback from them on how to improve the solution. You will be submitting a post-presentation reflection statement based on your conversations with the attendees.
+- Discussion of chapter "Introduction: Bodies, Embodiment, and Embodied Rhetorics" by A. Abby Knoblauch and Marie E. Moeller from the book *[Bodies of Knowledge: Embodied Rhetorics in Theory and Practice](https://www.jstor.org/stable/j.ctv2nv8c0c)*
+- Discussion of the video “[Striptease to save the trees](https://vimeo.com/3448925)”
+- Discussion of the article "[Naked protests in South Africa: a psychologist explores the emotional power of this form of activism](https://theconversation.com/naked-protests-in-south-africa-a-psychologist-explores-the-emotional-power-of-this-form-of-activism-238530)"
 
 {: .homework }
-> 1) Read the assigned reading for next class
+> Complete the assigned readings for the next class 
 
 ### Apr 2
 
-- Introduction to [Project 3 - Handout](https://docs.google.com/document/d/136RZjTmgqsJycXGEzhKARcCwgXyFkjwn3cGQnRsp4bc/edit?usp=sharing)
-- Discussion of the video "[Striptease to save the trees](https://vimeo.com/3448925)"
-- Discussion of the "[Introduction](https://drive.google.com/file/d/1_NtF6XUhXQXPQ2-sOYfFh3RkihajXhkz/view?usp=drive_link)" of the book *Bodies of Knowledge: Embodied Rhetorics in Theory and Practice*
+- Introduction to Project 3 - Handout
+- Discussion of the article "Unruly Arguments: The Body Rhetoric of Earth First!, Act Up, and Queer Nation" by Kevin Michael DeLuca
+- Discussion of the essay "[My Name Is Beauty](https://emergencemagazine.org/essay/my-name-is-beauty/)" by Jake Skeets
 
 {: .homework }
-> 1) Complete the assigned reading for the next class; 2) Submit P2 - Post-presentation Reflection Statement by Apr 6
+> Complete the assigned readings for the next class 
 
 ## Week 12
 
 ### Apr 7
 
-- Discussion of "[Walking with Relatives: Indigenous Bodies of Protest](https://drive.google.com/file/d/1QexX9fkriNmmHoZynZvudb_2mtrXjcR0/view?usp=sharing)"
-- Research and discussion of potential topic ideas for P3
+- Ceramic workshop with Isabel Llosa
+- Discussion of the essay "Re-imagining education by thinking with craft as a spatiotemporal, embodied and material practice." by Mixue Li & Susan Jones (read the first 11 pages of the essay)
+- Discussion of the book chapter "Crafting New Approaches to Composition" by Kristin Prins from the book [Composing Media Composing Embodiment](https://www.jstor.org/stable/j.ctt4cgnxt)
+- Discussion of the podcast "[Pedagogue: Episode 48: Kristi Prins and Jason Luther](https://www.pedagoguepodcast.com/blog/episode-48-kristi-prins-and-jason-luther)" 
 
 {: .homework }
-> Complete the assigned reading for the next class
+> 1) Complete the assigned readings for the next class; 2) Submit P3 - Topic Idea by **Apr 8** 
 
 ### Apr 9
 
-- Discussion of "[A Groove We Can Move To](https://drive.google.com/file/d/1wG4HMnpDZVLhKB1JDFEcN2nHZElYEhF2/view?usp=sharing)"
-- Research and discussion of potential topic ideas for P3
+- Discussion of "Introduction: (Re)Mapping Rhetoric’s Sensory Past, Present, and Future" by Steph Ceraso & Jonathan W. Stone from the book *[Sensory Rhetorics: Sensation, Persuasion, and the Politics of Feeling](https://www.psupress.org/books/titles/978-0-271-10123-1.html)* (read the first 16 pages of the essay)
+- Discussion of "[The Big Rhetorical Podcast: Episode 191: Interview with Dr. Lisa L. Phillips](https://creators.spotify.com/pod/profile/the-big-rhetorical/episodes/191-Dr--Lisa-L--Phillips-e3gj140)"
+- Discussion of Project 3 topic ideas
 
 {: .homework }
-> 1) Submit P3 - Topic Idea by April 13; 2) Complete the assigned reading for the next class
+> 1) Complete the assigned readings for the next class; 2) Submit P3 - Preliminary Research by **Apr 12** 
 
 ## Week 13
 
 ### Apr 14
 
-- Discussion of "[Wanaragua: An Embodied Performance of Resistance, Recognition and Resilience Among The Garinagu of Belize](https://constell8cr.com/issue-4/wanaragua-performance-of-resistance-recognition-and-resilience/)"
-- Conduct preliminary research for P3
-- Help with composing a multimodal component and a website through this [Google Tutorial](https://www.youtube.com/watch?v=5BhCVvFWEtE)
+- Discussion of the chapter “Walking with Relatives: Indigenous Bodies of Protest” from the book by Joyce Rain Anderson *[Unruly Rhetorics: Protest, Persuasion, and Publics](https://www.jstor.org/stable/j.ctv75d8pr?turn_away=true)*
+- Discussion of the essay "[Body Linguistics: The Effect of Language on Dancers' Self-Perception](https://sites.google.com/swarthmore.edu/language-on-dance?usp=sharing)" by Ellen Stewart
 
 {: .homework }
-> 1) Submit P3 - Preliminary Research by Apr 16; 2) Start working on P3 - Rough Draft
+> 1) Complete the assigned readings for the next class; 2) Submit P3 - Outline by **Apr 15** 
 
 ### Apr 16
 
-- NO CLASS (Please note that class is canceled in lieu of the out-of-class participation expected of you at [CRCQL's](https://chesterpaej.org/about/) environmental justice march on XXX)
+- Discussion of the chapter “A Groove We Can Move To” from the book by Jonathan Sterne *[Unruly Rhetorics: Protest, Persuasion, and Publics](https://www.jstor.org/stable/j.ctv75d8pr?turn_away=true)*
+- Discussion of the essay "[Embodiment in Classical Music Performance](https://sites.google.com/swarthmore.edu/justine-sullivan-engl001j?usp=sharing)" by Justine Sullivan
 
 {: .homework }
-> 1) Work on P3 - Rough Draft; 2) Complete the assigned reading for the next class; 3) Participate in [CRCQL's](https://chesterpaej.org/about/) environmental justice march on April 20 (more information will be provided and you will be provided with transportation)
+> 1) Complete the assigned readings for the next class; 2) Submit P3 - Rough Draft by **Apr 19** 
+
 
 ## Week 14
 
 ### Apr 21
 
-- Read and discuss of a portion of the essay "[My Name is /KLA-ris/: The Bordered Name of an American Latina](https://constell8cr.com/articles/my-name-is-kla-ris-the-bordered-name-of-an-american-latina/)"
-- In-class time to work on P3 - Rough Draft
-- Get help from your instructor and peers and get any questions answered
+- Discussion of the essay “[My Name is /KLA-ris/: The Bordered Name of an American Latina](https://constell8cr.com/articles/my-name-is-kla-ris-the-bordered-name-of-an-american-latina/)” by Clarice A. Blanco
+- Discussion of the essay "[Mindfulness versus UTR: The Surprising Consequences of Tennis's New Rating System](https://sites.google.com/swarthmore.edu/mindfulnessversusutr/home?pli=1&authuser=0)" by Ella Strickler
 
 {: .homework }
-> Submit P3 - Rough Draft by Apr 23
+> 1) Complete the assigned readings for the next class; 2) Submit P3 - Peer Feedback by **Apr 22** 
 
 ### Apr 23
 
-- No class, rather students will meet with me for individual conferences for 20 minutes to receive feedback on their rough draft. Conference is mandatory for each student and will be held on Apr 25 and 26. Sign-up sheet will be provided in due time.
+NO CLASS (Please note that class is canceled in lieu of the out-of-class participation expected of you for [CRCQL’s](https://chesterpaej.org/about/) environmental justice march on May 2)
 
 {: .homework }
-> Submit P3 - Peer Feedback by Apr 27
+> Complete the assigned readings for the next class
 
 ## Week 15
 
 ### Apr 28
 
-- Setting up of revision goals for P3
-- In-class work time to work on your Google Site and P3 Final Draft
-- Introduction to the Final Reflection Assignment
+- Discussion of the essay "[Writing as Embodied, College Football Plays as Embodied: Extracurricular Multimodal Composing](https://www.compositionforum.com/issue/29/writing-as-embodied.php)"
+- Introduction to the Final Reflection Assignment handout
 
 {: .homework }
-> Work on P3 Final Draft
+> Work on P3 - Final Draft
 
 ### Apr 30
 
@@ -305,5 +289,10 @@ SPRING BREAK. NO CLASS.
 - Complete course evaluation
 
 {: .homework }
-> P3 - Final Draft due by May 7
-> Final Reflection Assignment due by May 11
+> 1) Attend the CRCQL's annual environmental justice march on **May 1**; 2) Complete the post-march reflection exercise (this due date also applies those who are not able to attend the march and completing other make-up activities) by **May 5**
+
+## Final submissions 
+
+{: .homework }
+> 1) Submit the P3 - Final Draft by **May 8**
+> 2) Submit the Final Reflection Assignment by **May 10**

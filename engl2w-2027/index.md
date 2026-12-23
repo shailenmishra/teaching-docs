@@ -5,7 +5,7 @@ layout: default
 has_toc: false
 ---
 
-# ENGL 2W - Words Matter - Spring 2026
+# ENGL 2W - Words Matter - Spring 2027
 
 Use the navigation bar to your left to navigate course contents. You'll find five links in the navigation bar: 
 

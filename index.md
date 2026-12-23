@@ -10,5 +10,5 @@ Welcome to my teaching space. You will find in this website various course mater
 
 This semester (Spring 2027) I am teaching the courses **ENGL 2W - Words Matter** and **ENGL 1J - Persuasion**. Click the button below that applies to your course to access the necessary course materials. Or you can use the sidebar to the left to navigate to your course materials. 
 
-[English 2W](https://shailenmishra.com/teaching-docs/engl2w-2027/){: .btn .btn-purple }
-[English 1J](https://shailenmishra.com/teaching-docs/engl1j-2027/){: .btn .btn-green }
+[English 1J](https://teaching-docs-shailenmishra.pages.dev/engl1j-2027/){: .btn .btn-green }
+[English 2W](https://teaching-docs-shailenmishra.pages.dev/engl2w-2027/){: .btn .btn-purple }
